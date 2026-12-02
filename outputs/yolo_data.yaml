@@ -1,0 +1,8 @@
+path: C:\Users\PRATIK\OneDrive\Desktop\Aerial_Object_Classification\dataset\object_detection_Dataset-20261202T062731Z-1-001\object_detection_Dataset
+train: C:\Users\PRATIK\OneDrive\Desktop\Aerial_Object_Classification\dataset\object_detection_Dataset-20261202T062731Z-1-001\object_detection_Dataset\train\images
+val: C:\Users\PRATIK\OneDrive\Desktop\Aerial_Object_Classification\dataset\object_detection_Dataset-20261202T062731Z-1-001\object_detection_Dataset\valid\images
+names:
+- Bird
+- drone
+nc: 2
+test: C:\Users\PRATIK\OneDrive\Desktop\Aerial_Object_Classification\dataset\object_detection_Dataset-20261202T062731Z-1-001\object_detection_Dataset\test\images
